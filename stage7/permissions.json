@@ -1,0 +1,100 @@
+{
+  "default": "ask",
+  "rules": [
+    {
+      "tool": "repo_map",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "grep_files",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "glob_files",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "write_memory",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "read_memory",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "task",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "load_skill",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "search_kb",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "word_stats",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "read_file",
+      "pattern": "*",
+      "action": "allow"
+    },
+    {
+      "tool": "edit_file",
+      "pattern": "toy_repo/*",
+      "action": "allow"
+    },
+    {
+      "tool": "write_file",
+      "pattern": "toy_repo/*",
+      "action": "allow"
+    },
+    {
+      "tool": "run_shell",
+      "pattern": "cd toy_repo*",
+      "action": "allow"
+    },
+    {
+      "tool": "run_shell",
+      "pattern": "python3 toy_repo/*",
+      "action": "allow"
+    },
+    {
+      "tool": "run_shell",
+      "pattern": "ls*",
+      "action": "allow"
+    },
+    {
+      "tool": "run_shell",
+      "pattern": "find *",
+      "action": "allow"
+    },
+    {
+      "tool": "run_shell",
+      "pattern": "rm *",
+      "action": "deny"
+    },
+    {
+      "tool": "set_policy",
+      "pattern": "*",
+      "action": "ask"
+    }
+  ],
+  "hooks": {
+    "pre_tool": [
+      "python3 pre_tool_hook.py"
+    ]
+  }
+}

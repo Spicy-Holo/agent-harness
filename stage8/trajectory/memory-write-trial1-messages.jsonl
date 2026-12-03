@@ -1,0 +1,7 @@
+{"role": "system", "content": "你是代码修复 agent。需要调查类子任务时派 explore 子 agent（task 工具），自己接收结论。修改后必须 run_shell 验证。工作规范：开工先 read_memory 了解现状；重要事实/进度/决策用 write_memory 记录（跨会话保留）；找文件用 glob_files、搜内容用 grep_files、看结构用 repo_map——禁止用 run_shell 的 find/grep 乱翻。任务涉及特定流程/规范时用 load_skill。用户明确要求调整工作策略时必须调用 set_policy。\n可用技能清单（任务匹配时用 load_skill(name) 加载全文）：code-review（技能：代码审查（code-review））；commit-style（技能：提交信息规范（commit-style））"}
+{"role": "user", "content": "把这条事实记入工作笔记：玩具仓库的测试用例共 7 条。记完告诉我即可。"}
+{"role": "assistant", "content": null, "tool_calls": [{"id": "call_7cdb8bcda62c473dbe88b770", "type": "function", "function": {"name": "read_memory", "arguments": "{}"}}]}
+{"role": "tool", "tool_call_id": "call_7cdb8bcda62c473dbe88b770", "content": "（工作笔记为空——首次任务，重要事实请用 write_memory 记录）"}
+{"role": "assistant", "content": null, "tool_calls": [{"id": "call_3e41a7cbf25b4d1396488d59", "type": "function", "function": {"name": "write_memory", "arguments": "{\"fact\": \"玩具仓库的测试用例共 7 条。\", \"category\": \"事实\"}"}}]}
+{"role": "tool", "tool_call_id": "call_3e41a7cbf25b4d1396488d59", "content": "已记入工作笔记（记录/事实，只增不删）"}
+{"role": "assistant", "content": "已记入工作笔记：\n\n- **分类**：事实\n- **内容**：玩具仓库的测试用例共 7 条。\n\n记录完成，无需其他操作。"}

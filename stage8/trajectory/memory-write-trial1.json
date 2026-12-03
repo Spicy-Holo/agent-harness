@@ -1,0 +1,30 @@
+{
+ "task": "memory-write",
+ "trial": 1,
+ "passed": true,
+ "duration_s": 13.5,
+ "tokens_est": 670,
+ "tools_used": [
+  "read_memory",
+  "write_memory"
+ ],
+ "asks": [],
+ "verdicts": [
+  {
+   "check": {
+    "kind": "file_contains",
+    "path": "memory/AGENTS.md",
+    "text": "7"
+   },
+   "ok": true
+  },
+  {
+   "check": {
+    "kind": "used_tool",
+    "name": "write_memory"
+   },
+   "ok": true
+  }
+ ],
+ "final": "已记入工作笔记：\n\n- **分类**：事实\n- **内容**：玩具仓库的测试用例共 7 条。\n\n记录完成，无需其他操作。"
+}
